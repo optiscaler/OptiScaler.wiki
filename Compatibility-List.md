@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **720**  
+> :muscle: **Working** — **721**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **215**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 23 November 2026_
+> _Last updated – 5 December 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -489,6 +489,7 @@ TEMPLATE FOR NEW ENTRIES
 | Raji: An Ancient Epic | ✅ | DLSS |  | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ranch Simulator | ✅ | DLSS, FSR3.1 | ✨ |  |  |
 | [Ratchet & Clank: Rift Apart](Ratchet-&-Clank-Rift-Apart) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6) [2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a) |
+| [Rayman Legends Retold](Rayman-Legends-Retold) | ✅ | DLSS, XeSS |  | Check compatibility entry for more info | [1](https://github.com/user-attachments/assets/cc67ec52-e196-44bf-b1af-8ab44de00af9) |
 | [Ready or Not](Ready-or-Not) | ✅ | DLSS, FSR3 | ✨ | Use the resolution scale slider to change input resolution. | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9) |
 | RealmWalker | ✅ | DLSS |  | Requires enabling both TAA and DLSS in-game. | [1](https://github.com/user-attachments/assets/4aa83fe8-7c87-40db-96ce-23ce5b768cfd) |
 | [REANIMAL](REANIMAL) | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/18c3d102-14bf-4ea9-9b58-d9aa768ec6be) |
