@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **721**  
+> :muscle: **Working** — **722**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **215**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 5 December 2026_
+> _Last updated – 9 December 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -689,7 +689,8 @@ TEMPLATE FOR NEW ENTRIES
 | Voodoo Fishin' | ✅ | DLSS |  | Set Dxgi=false as spoofing isn't required for DLSS inputs. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/a2aafa82-a430-4e7f-8ff5-b747eb28692e) |
 | Voyagers of Nera | ✅ | DLSS |  |  | 🐧[1](https://github.com/user-attachments/assets/8a006f64-bdd8-4e35-bd77-8c99a35be2e9) |
 | Wanted: Dead | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b) |
-| Warhammer 40,000: Darktide | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/36661fbd-3310-48ee-9b95-20de1da95546) [2](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [3](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) |
+| Warhammer 40,000: Darktide | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/36661fbd-3310-48ee-9b95-20de1da95546) [2](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [3](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) |
+| Warhammer 40,000: Dawn of War IV | ✅ | DLSS |  | DLSS requires spoofing enabled to work _(despite always being selectable)_. | [1](https://github.com/user-attachments/assets/2f3954b0-ab68-4ef0-839e-0b384572e9e1) |
 | Warhammer 40,000: Space Marine 2 | ✅ | DLSS, FSR3.1 |  | Disable EAC to load OptiScaler. |  |
 | Watch Dogs: Legion | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e) <br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](Way-of-the-Hunter) | ✅ | DLSS, FSR2 | ✨ | Run in DX12 (even FSR2 works), but FSR2 inputs crash the game in DX11 - EnableFsr2Inputs=false, DX11 mode requires [UE DX11 note](https://github.com/optiscaler/OptiScaler/wiki/FSR4-Compatibility-List#fsr4-shimmering-on-ue-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
