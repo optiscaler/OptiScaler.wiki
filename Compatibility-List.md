@@ -26,16 +26,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **722**  
+> :muscle: **Working** — **723**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **215**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **216**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 9 December 2026_
+> _Last updated – 10 December 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -549,6 +549,7 @@ TEMPLATE FOR NEW ENTRIES
 | Simulakros | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
 | SlavicPunk: Oldtimer | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718) |
 | Slender: The Arrival | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8) |
+| [Slitterhead](Slitterhead) | ✅ | FSR3 | ✨ | FSR3 only, requires using OptiPatcher to work properly, check compatibility entry for more info | [1](https://github.com/user-attachments/assets/4131840b-13e9-45f0-91a6-d7d958b9d70d) |
 | Smalland: Survive the Wilds | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) | 
 | Smalland: Survive the Wilds | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) | 
 | Smile Protocol Demo | ✅ | DLSS |  | FSR FG output crashes. Use XeFG instead. | [1](https://github.com/user-attachments/assets/87904676-72fe-4b32-b5d5-def61682eea7) |
