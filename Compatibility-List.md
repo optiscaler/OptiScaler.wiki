@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **723**  
+> :muscle: **Working** — **724**
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **216**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 13 December 2026_
+> _Last updated – 14 December 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -546,6 +546,7 @@ TEMPLATE FOR NEW ENTRIES
 | [SILENT HILL 2 (2024)](Silent-Hill-2-Remake) | ✅ | DLSS, FSR3.1, XeSS | ✨ | DLSS -> FSR4 on balanced flickers. Either change upscaling preset or inputs.  May require UE5 [engine tweak](Unreal-Engine-Tweaks). | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5) <br>🐧[1](https://github.com/user-attachments/assets/d9e9229a-ece3-42fe-806a-4e21c1e376c4) |
 | [SILENT HILL f](Silent-Hill-f) | ✅ | DLSS, FSR3.1 | ✨ | DLSS input flickers on some presets (e.g. Balanced), stick to FSR inputs. | [1](https://github.com/user-attachments/assets/90add325-9704-4a87-a6d4-f2c12f4e2cc8) [2](https://github.com/user-attachments/assets/c232c8ac-2242-433e-993e-b5589e670140) |
 | SILENT HILL: Townfall | ✅ | DLSS, FSR3.1/4 | ✨ | Recommended to disable Letterboxing and Mouse Smoothing | [1](https://github.com/user-attachments/assets/152a8921-a7e5-431c-9c4d-d724aaa1cb71) [2](https://github.com/user-attachments/assets/32991baa-a44c-4085-8c84-42bea4bbb743) |
+| [Silver Palace](Silver-Palace) | ✅ | DLSS |  |  |  |
 | Simulakros | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
 | SlavicPunk: Oldtimer | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718) |
 | Slender: The Arrival | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8) |
