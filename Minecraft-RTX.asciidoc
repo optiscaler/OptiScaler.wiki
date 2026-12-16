@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `d3d12.dll`
@@ -21,7 +21,8 @@
 |**Known Issues**
 a| 
 * Mouse input on the OptiScaler overlay only works in the pause menu, while keyboard input (arrow keys, Tab and Space) always works.
-* Use the Upscale Ratio Override in OptiScaler to increase the upscale ratio from the forced default Quality preset (1.5). Setting the ratio to less than 1.5 results in black bars and artifacts.
+* +++<s>Use the Upscale Ratio Override in OptiScaler to increase the upscale ratio from the forced default Quality preset (1.5). Setting the ratio to less than 1.5 or even higher results in black bars and artifacts.</s>+++
+** _Not guaranteed to work as the game has *rendering issues* (black bars, artifacts) when overriding the forced upscale ratio (even through Nvidia app). Devs seem to have an On/Off DLSS toggle for a reason_
 * Log files cannot be created due to missing permissions.
 
 |**Notes**
