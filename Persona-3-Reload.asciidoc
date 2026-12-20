@@ -10,7 +10,7 @@
 |W11 26H2
 
 |**GPU**
-|RTX 5060 Ti
+|RTX 5060 Ti, 9070XT
 
 |**Upscaler Inputs**
 |DLSS, XeSS
@@ -26,15 +26,31 @@ a|
 
 |**Notes**
 a|
-* **To install OptiScaler on this game:**
-. Download and extract huutaiii's https://www.patreon.com/huutaiii/posts/p3r-enhanced-fsr-159746051[P3R Enhanced] mod to `P3R/Binaries/Win64` (the game folder).
-. Download and extract OptiScaler to the same location and run the included setup file (setup_windows.bat for Windows or setup_linux.sh for Linux), then select `d3d12.dll` as your filename and (ignore on Nvidia) select `Yes` to DLSS inputs if planning to use FG, otherwise select `No`.
-. Launch the game, open P3R Enhanced's menu using F1 and select DLSS or XeSS, and now everything should work.
+### To install OptiScaler on this game:
 
- ___
+* Download and extract huutaiii's https://www.patreon.com/huutaiii/posts/p3r-enhanced-fsr-159746051[P3R Enhanced] mod to `P3R/Binaries/Win64` (the game folder).
+* Download and extract OptiScaler to the same location and run the included setup file (setup_windows.bat for Windows or setup_linux.sh for Linux), then select `d3d12.dll` as your filename and (ignore on Nvidia) select `Yes` to DLSS inputs if planning to use FG, otherwise select `No`.
+* Launch the game, open P3R Enhanced's menu using F1 and select DLSS or XeSS, and now everything should work.
+
+---
+
+### Alternative method (might work better on AMD)
+
+* Rename *P3R Enhanced*'s `DXGI.dll` to `d3d12.dll`, use *Opti* as `dxgi.dll`
+
+Both DLSS and DLSS FG can be enabled with DXGI spoofing disabled. In `P3R/Binaries/Win64/P3RE/P3RE.toml`, set the following:
+
+```
+[Renderer]
+UpscaleProvider = 1
+FrameGenProvider = 1
+```
+
+---
 
 * FPS is locked to 120 without FG. To unlock it, use Lyall's https://codeberg.org/Lyall/P3RFix[P3RFix] and in `P3RFix.ini`, set the following:
-```ini
+
+```
 [FPS Cap]
 ; WARNING: This is still considered experimental and may break voice lines or certain timings. Disable this if you run in to any issues.
 ; Set to true to enable adjustable FPS cap value.
@@ -44,5 +60,5 @@ Framerate = 999
 ```
 
 |**Reported By**
-|Keu
+|Keu, imonace
 |=== 
