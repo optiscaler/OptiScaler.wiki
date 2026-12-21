@@ -71,3 +71,45 @@ a|
 |**Reported By**
 |onehoon, Saenu, PeterPaaaaarker, Um, biri, TheRazerMD, April, sokilo_ej
 |=== 
+
+---
+
+=== Linux / Proton (FSR inputs + FSR FG)
+
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|v10.0.0-dev-20261220 (badcda70)
+
+|**Filename**
+|`dxgi.dll`, loaded by the Proton build's OptiScaler support from `system32/umu` (`WINE_OPTISCALER_NAME=dxgi.dll`), not from the game folder
+
+|**OS**
+|CachyOS (Linux 7.3), Proton-wineland 11.0, Steam
+
+|**GPU**
+|RX 9060 XT (RADV, Mesa 26.3)
+
+|**Upscaler Inputs**
+|FFX (the game's native FSR)
+
+|**FG Inputs**
+|FSR FG (FFX) -> FSR FG output (`FGInput=fsrfg`, `FGOutput=fsrfg`)
+
+|**Known Issues**
+a|
+* `-use-d3d12` is required, and the Steam launch options must skip the launcher, e.g. `bash -c 'c=("$@"); c[-1]="${c[-1]%/*}/games/ZenlessZoneZero Game/ZenlessZoneZero.exe"; exec "${c[@]}" -use-d3d12' _ %command%`
+* Without `-use-d3d12` the game runs in DX11; `-force-vulkan` is ignored (no Vulkan renderer on PC)
+* While switching between gameplay and dialogs/menus, FG turns on and off every frame for a few seconds (the game turns FG off in dialogs), which spams the log at `LogLevel=2`
+
+|**Notes**
+a|
+* The old "FSR 3.1 FG inputs have no HUD and break on menus" issue did not happen on v10 here: HUD fine with FG on, FG fine after menus
+* `Dxgi=true` works with this loading method, no `dxvk.conf` spoof needed
+* `UpscaleRatioOverride` 1.0 (native AA) works with FFX inputs
+* Anti-Lag 2 through the built-in fakenvapi: `ForceReflex=2`, `LowLatencyOutput=3`; with OptiScaler FG, `FramerateLimit` is the output cap (180 = 90 base)
+* Pick FSR + FSR Frame Generation in the game's graphics menu
+
+|**Reported By**
+|francomeisterm
+|===
