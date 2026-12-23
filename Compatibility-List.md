@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **724**
+> :muscle: **Working** — **725**
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **216**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 14 December 2026_
+> _Last updated – 23 December 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -719,6 +719,7 @@ TEMPLATE FOR NEW ENTRIES
 | [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/a483808e-253b-4dad-beea-a21d3ed8ec0f) [2](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](Wuthering-Waves) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Works with `dxgi.dll`  or `winmm.dll`  in latest game update, launch game from Client-Win64-Shipping.exe. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✅ | DLSS |  | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
+| Yakuza Kiwami 2 | ✅ | DLSS, FSR3.1, XeSS |  |  |[1](https://github.com/user-attachments/assets/54dd42a0-dcc6-4c1c-904c-851d851353af) |
 | Yet Another Zombie Survivors | ✅ | DLSS |  | Set Dxgi=false as spoofing isn't required for DLSS inputs. DX12 can be forced via launch option force-d3d12. Game has a fake FSR3.1 toggle that is also DLSS. | [1](https://github.com/user-attachments/assets/9d0454fb-451d-4bf1-9dbc-3176ec85346d) [2](https://github.com/user-attachments/assets/3b1df241-8ffc-4516-b5a9-e602bb4d587c) |
 | Yooka-Replaylee | ✅ | DLSS |  | Unity game - FSR2 inputs are not supported | [1](https://github.com/user-attachments/assets/d3fff2f2-1915-4a04-b6c5-9f98893eef5b) |
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/e024b3e6-7f19-481e-9bcd-20e7d0778a50) [2](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
