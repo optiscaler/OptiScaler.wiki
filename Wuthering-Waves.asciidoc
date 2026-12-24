@@ -33,6 +33,7 @@ a|
 
 * FSR inputs disable SSR. *DLSS or XeSS inputs (read notes) are recommended*.
 * *FSR-FG output crashes* with DLSSG via Streamline inputs _(probably also with OptiFG)_
+** _Possibly doesn't crash anymore with Opti v10 Nightlies_
 ** To use FSR3.1-FG, use Nukem's DLSSG inputs or FSR3.1-FG inputs.
 ** To use FSR4-FG, use FSR3.1-FG inputs.
 
@@ -158,3 +159,43 @@ a|
 |**Reported By**
 |ID9442, TheRazerMD, Um
 |=== 
+
+---
+
+=== Linux / Proton (DLSSG -> FSR4 FG, Anti-Lag 2)
+
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|v10.0.0-dev-20261220 (badcda70), game version 4.0
+
+|**Filename**
+|`dxgi.dll`, loaded by the Proton build's OptiScaler support from `system32/umu` (`WINE_OPTISCALER_NAME=dxgi.dll`), not from the game folder
+
+|**OS**
+|CachyOS (Linux 7.3), Proton-wineland 11.0-20261222 (x86_64_v3), Steam (`fullpackage` branch)
+
+|**GPU**
+|RX 9060 XT (RADV, Mesa 26.3)
+
+|**Upscaler Inputs**
+|DLSS (spoofed with `Dxgi=true`) -> FSR4 (`Dx12Upscaler=ffx`)
+
+|**FG Inputs**
+|DLSSG via Streamline -> FSR FG output (`FGInput=dlssg`, `FGOutput=fsrfg`, `FGIndex=0`)
+
+|**Known Issues**
+a|
+* After the 4.0 update the game needs a Proton build with the new kernel32 thread profiling stubs (dwproton 11.0-20 or newer, Proton-wineland 11.0-20261222 or newer); older builds abort ~15 s after launch
+* `Dxgi=true` is required: with `Dxgi=false` the game unloads nvapi, so Reflex, Anti-Lag 2 and DLSSG are all missing
+
+|**Notes**
+a|
+* DLSSG via Streamline -> FSR FG output did not crash on v10 here
+* Anti-Lag 2 through the built-in fakenvapi: `ForceReflex=2`, `LowLatencyOutput=3`; with OptiScaler FG, `FramerateLimit` is the output cap (180 = 90 base)
+* No DeviceProfiles.ini edit was needed on the Steam version
+* Pick DLSS + DLSS Frame Generation in the game's graphics menu
+
+|**Reported By**
+|francomeisterm
+|===
