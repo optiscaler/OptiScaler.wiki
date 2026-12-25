@@ -5,12 +5,16 @@
 >
 > * Unless stated otherwise, all upscaler outputs (DLSS, XeSS, FSR) should be supported.
 >
-> * The list below includes tested games, configuration options, and reported issues with possible workarounds shared by our community members. Because the wiki is currently locked to collaborators, you can only submit games over [our Discord server](https://discord.com/channels/995299945492008990/1005863090044284938).  
+> * The list below includes tested games, configuration options, and reported issues with possible workarounds shared by our community members. Because the wiki is currently locked to collaborators, you can only submit games over [our Discord server](https://discord.com/channels/995299945492008990/1005863090044284938) or through the Issue form.  
 
 > [!NOTE]
 > For games with **3rd party upscaler mod support**, please check [Upscaler mods support](#upscaler-mods-support).
 >
 > For **Luma UE mods**, please check [Luma Unreal Engine](#luma-unreal-engine).
+>
+> For **Unity Upscaler Bridge**, please check [Unity Upscaler Bridge](#unity-upscaler-bridge)
+>
+> ---
 >
 > For **compatibility with other mods** (Reshade, SpecialK), please check [this entry](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK)).
 >
@@ -20,13 +24,15 @@
 
 When adding a game, please include the following:
 
-* Game name.
-* Compatibility status: ✅ for compatible games, ➖ for games compatible on 1 operating system but not the other, and ❌ for incompatible games.
-* Upscaler inputs: DLSS, FSR3.1/4, XeSS.
-* OptiPatcher Support: ✨ for supported games, empty for unsupported.
-* Notes (optional): any short, relevant information for the game's compatibility.
-* Images: any screenshots of the game with the OptiScaler menu visible (JPEG is preferable).
-* Changelog indicating the games added, edited, or removed before submitting.
+* Game name
+* Compatibility status - _compatible; compatible on 1 operating system, but not the other; incompatible_
+* Upscaler inputs - _DLSS, FSR3.1/4, XeSS_
+* OptiPatcher Support - _only if supported, otherwise empty_
+* Notes (optional) - _any short, relevant information for the game's compatibility_
+* Images - _any screenshots of the game with the OptiScaler menu visible (JPEG is preferable)_
+* Changelog indicating the games added, edited, or removed before submitting
+
+---
 
 ### Detailed Compatibility Entries
 
@@ -40,7 +46,7 @@ If the information required for a game cannot fit in this page's notes field, yo
 >
 > * :boom: **Working on a single OS** — **2**
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **217**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **218**  
 >
 > :skull: **Not working** — **3**  
 >
@@ -270,7 +276,7 @@ TEMPLATE FOR NEW ENTRIES
 | Fight or Flight | ✅ | DLSS, FSR2, XeSS |  | APIs can be switched between DX11 and DX12 in the game settings. Set HUDFix limit to 2 for OptiFG. | [1](https://github.com/user-attachments/assets/f6715c2b-af2e-4bf0-92c1-c51190a046e5) |
 | [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS, FSR3.1 | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/c83476c9-cf54-4f8e-a2d5-fd01b48e6fd4) |
 | [FINAL FANTASY XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
-| [FINAL FANTASY XVI](FINAL-FANTASY-XVI) | ✅ | DLSS, FSR3.1, XeSS |  | Might require enabling [Non-Linear PQ Input](#Image-Quality) for better image quality with FSR4. | [1](https://github.com/user-attachments/assets/63cac11e-8732-4266-a61f-882ce58cb0e0) [2](https://github.com/user-attachments/assets/49242536-5ac1-4fba-9496-99993d382e5b) [3](https://github.com/user-attachments/assets/7accee22-4603-4429-b2ed-3e2ce4395ce4) [4](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
+| [FINAL FANTASY XVI](FINAL-FANTASY-XVI) | ✅ | DLSS, FSR3.1, XeSS | ✨ | Might require enabling [Non-Linear PQ Input](#Image-Quality) for better image quality with FSR4. | [1](https://github.com/user-attachments/assets/63cac11e-8732-4266-a61f-882ce58cb0e0) [2](https://github.com/user-attachments/assets/49242536-5ac1-4fba-9496-99993d382e5b) [3](https://github.com/user-attachments/assets/7accee22-4603-4429-b2ed-3e2ce4395ce4) [4](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | Finnish Cottage Simulator | ✅ | DLSS, FSR3.1, XeSS |  | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with FSR4. | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120) |
 | Firefighting Simulator: Ignite | ✅ | DLSS, FSR3 |  | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✅ | DLSS |  | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182) |
@@ -730,7 +736,7 @@ TEMPLATE FOR NEW ENTRIES
 | [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/a483808e-253b-4dad-beea-a21d3ed8ec0f) [2](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](Wuthering-Waves) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Works with `dxgi.dll`  or `winmm.dll`  in latest game update, launch game from Client-Win64-Shipping.exe. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✅ | DLSS |  | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
-| Yakuza Kiwami 2 | ✅ | DLSS, FSR3.1, XeSS |  | |[1](https://github.com/user-attachments/assets/54dd42a0-dcc6-4c1c-904c-851d851353af) |
+| Yakuza Kiwami 2 | ✅ | DLSS, FSR3.1, XeSS | ✨ | |[1](https://github.com/user-attachments/assets/54dd42a0-dcc6-4c1c-904c-851d851353af) |
 | Yet Another Zombie Survivors | ✅ | DLSS |  | Set Dxgi=false as spoofing isn't required for DLSS inputs. DX12 can be forced via launch option force-d3d12. Game has a fake FSR3.1 toggle that is also DLSS. | [1](https://github.com/user-attachments/assets/9d0454fb-451d-4bf1-9dbc-3176ec85346d) [2](https://github.com/user-attachments/assets/3b1df241-8ffc-4516-b5a9-e602bb4d587c) |
 | Yooka-Replaylee | ✅ | DLSS |  | Unity game - FSR2 inputs are not supported | [1](https://github.com/user-attachments/assets/d3fff2f2-1915-4a04-b6c5-9f98893eef5b) |
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/e024b3e6-7f19-481e-9bcd-20e7d0778a50) [2](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
