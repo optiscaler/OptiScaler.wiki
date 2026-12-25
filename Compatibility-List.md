@@ -44,7 +44,7 @@ If the information required for a game cannot fit in this page's notes field, yo
 > [!TIP]
 > :muscle: **Working** — **814**
 >
-> * :boom: **Working on a single OS** — **2**
+> * :wavy_dash: **Working on a single OS** — **2**
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **218**  
 >
